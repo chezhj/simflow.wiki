@@ -28,6 +28,6 @@ As I am dyslectic, you probably find spelling errors too. Feel free to report th
 see the [issue list](https://github.com/chezhj/SmartTrainingChecklist/issues)
 
 ## Links
-[xChecklist](https://forums.x-plane.org/files/file/20785-xchecklist-linwinmac/)
-[Avitab Webbrowser](https://forums.x-plane.org/files/file/93812-avitab-browser-a-web-browser-addon-for-the-avitab-plugin/)
++ [xChecklist](https://forums.x-plane.org/files/file/20785-xchecklist-linwinmac/)
++ [Avitab Webbrowser](https://forums.x-plane.org/files/file/93812-avitab-browser-a-web-browser-addon-for-the-avitab-plugin/)
 

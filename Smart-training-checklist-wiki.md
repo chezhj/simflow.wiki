@@ -25,6 +25,7 @@ To copy the clist folder to your plane directory I created a powershell script.
 ## Wishes & Known issues
 In general there are a lot data-refs missing or incorrect for xChecklist to be able to automatically check an item.
 As I am dyslectic, you probably find spelling errors too. Feel free to report them.
+
 see the [issue list](https://github.com/chezhj/SmartTrainingChecklist/issues)
 
 ## Links

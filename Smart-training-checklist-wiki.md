@@ -9,7 +9,21 @@ The idea: as a (beginner) pilot you need some assistance in configuring the B737
 * Use cookie to store simbrief id
  
 ## Usage
+* prepare you flight as usual (simbrief) and check departure conditions
+* open fly.vdwaal.net
+* check items that are appropriate (todo detailed explanation) and hit next
+* On the procedure overview page you can
+** Select the first procedure to start with and use the browser interface through all the checks
+** select export xChecklist. A clist.txt file will be downloaded to be placed in the airplane directory
+
+In the Zibo and Avitab it is possible to load the website in the tab with a plugin, see links.
+To copy the clist folder to your plane directory I created a powershell script.  
 
 ## Known issues
+In general there are a lot data-refs missing or incorrect for xChecklist to be able to automatically check an item.
 see the [issue list](https://github.com/chezhj/SmartTrainingChecklist/issues)
+
+## Links
+[xChecklist](https://forums.x-plane.org/files/file/20785-xchecklist-linwinmac/)
+[Avitab Webbrowser](https://forums.x-plane.org/files/file/93812-avitab-browser-a-web-browser-addon-for-the-avitab-plugin/)
 
